@@ -1,0 +1,9 @@
+# Secrets : ne jamais publier
+credentials.json
+token.json
+.env
+config.yaml
+
+__pycache__/
+*.pyc
+.venv/

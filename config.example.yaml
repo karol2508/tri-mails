@@ -1,0 +1,34 @@
+# Copie ce fichier en config.yaml puis adapte-le.
+# config.yaml n'est pas publié sur GitHub (voir .gitignore).
+
+# Qui tu es : l'IA s'en sert pour rédiger les brouillons.
+presentation: |
+  Je m'appelle Prénom Nom. Je dirige une petite agence qui aide les TPE et PME
+  à gagner du temps grâce à l'IA (automatisations, chatbots, formation).
+  Ton : professionnel, chaleureux, direct. Tutoiement interdit sauf si la personne tutoie.
+
+signature: |
+  Prénom Nom
+  Nom de l'agence
+  06 00 00 00 00
+
+# Catégories de tri. Chaque catégorie devient un libellé Gmail "IA/<nom>".
+categories:
+  Prospect: "Quelqu'un qui s'intéresse à mes services ou demande un devis."
+  Client: "Un client existant qui écrit au sujet d'un projet en cours."
+  Administratif: "Factures, banque, impôts, URSSAF, contrats, fournisseurs."
+  Partenariat: "Proposition de collaboration, presse, événement."
+  Newsletter: "Lettres d'information, promotions, notifications automatiques."
+  Autre: "Tout le reste."
+
+# Catégories pour lesquelles on ne propose jamais de réponse.
+sans_reponse: [Newsletter, Administratif]
+
+# Recherche Gmail des mails à traiter (même syntaxe que la barre de recherche Gmail).
+requete: "in:inbox is:unread newer_than:7d"
+
+# Nombre maximum de mails traités par exécution.
+max_mails: 20
+
+# Modèle Claude utilisé.
+modele: claude-opus-5-5
